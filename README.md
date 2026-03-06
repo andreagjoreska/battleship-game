@@ -43,7 +43,7 @@ jeu/
 - Full unit test coverage of the model and Swing components
 
 ### My Contributions
-Andrea Gjoreska led the development of `modele/logics` (core game logic), `modele/players` (player types and AI), `modele/plays` (game flow), and `util` (abstract base classes), with support from teammates on other parts of the project.
+I led the development of `modele/logics` (core game logic), `modele/players` (player types and AI), `modele/plays` (game flow), and `util` (abstract base classes), with support from teammates on other parts of the project.
 
 ### How to Run
 1. Compile the project using ANT (`ant build`) or your IDE
@@ -98,7 +98,7 @@ jeu/
 - Couverture complète de tests unitaires du modèle et des composants Swing
 
 ### Mes contributions
-Andrea Gjoreska a dirigé le développement de `modele/logics` (logique principale du jeu), `modele/players` (types de joueurs et IA), `modele/plays` (déroulement de la partie) et `util` (classes abstraites de base), avec la collaboration des autres membres du groupe sur les autres parties du projet.
+J'ai dirigé le développement de `modele/logics` (logique principale du jeu), `modele/players` (types de joueurs et IA), `modele/plays` (déroulement de la partie) et `util` (classes abstraites de base), avec la collaboration des autres membres du groupe sur les autres parties du projet.
 
 ### Exécution
 1. Compiler le projet avec ANT (`ant build`) ou votre IDE
